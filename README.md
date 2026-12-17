@@ -1,37 +1,44 @@
-# JupyterLite Demo
+# Python Basics
 
-[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/demo)
+An interactive, beginner-friendly introduction to Python, NumPy and Matplotlib. It runs in your web browser with [JupyterLite](https://jupyterlite.readthedocs.io/), so there is nothing to install.
 
-JupyterLite deployed as a static site to GitHub Pages, for demo purposes.
+## ✨ Open the notebook ✨
 
-## ✨ Try it in your browser ✨
+➡️ **https://joe-phillips.github.io/Python-Basics/notebooks/index.html?path=python_basics.ipynb**
 
-➡️ **https://jupyterlite.github.io/demo**
+The first cell you run may take a few seconds while Python loads in your browser.
 
-![github-pages](https://user-images.githubusercontent.com/591645/120649478-18258400-c47d-11eb-80e5-185e52ff2702.gif)
+## What it covers
+
+No previous coding experience is needed, and it takes around 30–45 minutes. Each section explains an idea, shows some example code and ends with a short task:
+
+1. Working in a Jupyter notebook
+2. Values, text and variables
+3. Calculations and operators
+4. Lists
+5. Loops
+6. Decisions with `if`, `elif` and `else`
+7. Functions
+8. Packages
+9. NumPy arrays
+10. Calculating with arrays
+11. Plotting with Matplotlib
+12. Understanding errors
+
+A quick reference at the end summarises everything.
+
+## Saving your work
+
+Your changes are saved in your browser, on that computer only. To keep a copy, use **File → Download**. If you clear your browser data or use a different computer, you will start again from the original notebook.
+
+## Running it on your own computer
+
+You can also download [`python_basics.ipynb`](content/python_basics.ipynb) and open it in any Jupyter installation (for example, one installed with [Anaconda](https://www.anaconda.com/download) or `pip install notebook`).
 
 ## Requirements
 
-JupyterLite is being tested against modern web browsers:
+A recent version of a modern web browser, such as Chrome, Edge, Firefox or Safari.
 
-- Firefox 90+
-- Chromium 89+
+## How this site is built
 
-## Deploy your JupyterLite website on GitHub Pages
-
-Check out the guide on the JupyterLite documentation: https://jupyterlite.readthedocs.io/en/latest/quickstart/deploy.html
-
-## Further Information and Updates
-
-For more info, keep an eye on the JupyterLite documentation:
-
-- How-to Guides: https://jupyterlite.readthedocs.io/en/latest/howto/index.html
-- Reference: https://jupyterlite.readthedocs.io/en/latest/reference/index.html
-
-This template provides the Pyodide kernel (`jupyterlite-pyodide-kernel`), the JavaScript kernel (`jupyterlite-javascript-kernel`), and the p5 kernel (`jupyterlite-p5-kernel`), along with other
-optional utilities and extensions to make the JupyterLite experience more enjoyable. See the
-[`requirements.txt` file](requirements.txt) for a list of all the dependencies provided.
-
-For a template based on the Xeus kernel, see the [`jupyterlite/xeus-python-demo` repository](https://github.com/jupyterlite/xeus-python-demo)
-
-
+This repository was created from the [JupyterLite demo template](https://github.com/jupyterlite/demo). Each change pushed to `main` is built by GitHub Actions and published to GitHub Pages. To update the notebook, replace `content/python_basics.ipynb` and wait for the build to finish.
