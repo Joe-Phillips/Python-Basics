@@ -10,7 +10,7 @@ The first cell you run may take a few seconds while Python loads in your browser
 
 ## What it covers
 
-No previous coding experience is needed, and it takes around 30–45 minutes. Each section explains an idea, shows some example code and ends with a short task:
+No previous coding experience is needed, and it takes around 30-45 minutes. Each section explains an idea, shows some example code and ends with a short task:
 
 1. Working in a Jupyter notebook
 2. Values, text and variables
